@@ -1,0 +1,231 @@
+* {
+    font-family: Arial, sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 60px;
+    font-size: 28px;
+}
+
+.cima {
+    width: 80%;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.cimaInput {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.quantDiv {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+.nomeTare {
+    flex: 1;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.btnTare {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+
+.btnTare:hover {
+    background-color: rgb(63, 63, 63);
+}
+
+.TotalTare {
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 20vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.listTare {
+    width: 75%;
+    margin: 70px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.tareCrds {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.h1List{
+    padding: 10px;
+    border-bottom: 1px gray solid;
+    margin-bottom: 40px;
+}
+
+.NumTotal{
+    font-size: 20px;
+}
+
+.ConcTare{
+    color: green;
+    font-size: 20px;
+}
+
+.numpend{
+    color: red;
+    font-size: 20px;
+}
+.cardTarefa {
+    width: 90%;
+    margin: 15px auto;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    background-color: white;
+}
+
+.nomeTask {
+    font-size: 16px;
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.botoesTask {
+    display: flex;
+    gap: 8px;
+}
+
+.botoesTask button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.btnConcluir {
+    background-color: #399b59;
+}
+
+.btnExcluir {
+    background-color: #d9534f;
+}
+
+@media (max-width: 480px) {
+    .cardTarefa {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botoesTask {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 768px) {
+
+    header {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    .cima {
+        width: 90%;
+    }
+
+    .quantDiv {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .TotalTare {
+        width: 40%;
+        height: 100px;
+    }
+
+    .listTare {
+        width: 85%;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .cima {
+        width: 95%;
+    }
+
+    .cimaInput {
+        padding: 15px 5px;
+        gap: 10px;
+    }
+
+    .nomeTare {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .btnTare {
+        padding: 12px 18px;
+    }
+
+    .quantDiv {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .TotalTare {
+        width: 90%;
+        height: 90px;
+    }
+
+    .listTare {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .h1List {
+        margin-bottom: 20px;
+        font-size: 22px;
+    }
+
+}

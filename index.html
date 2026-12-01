@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<header>
+    <h1>TO DO LIST</h1>
+</header>
+
+<body>
+    <div class="cima" id="cima">
+        <div class="cimaInput" id="cimaInput">
+            <input type="text" class="nomeTare" id="nomeTare" placeholder="What needs to be done?">
+            <button class="btnTare" id="btnTare">Add</button>
+        </div>
+        <div class="quantDiv">
+            <div class="TotalTare" id="TotalTare">
+                <h2>Total Tasks</h2>
+                <p id="NumTotal" class="NumTotal">0</p>
+            </div>
+            <div class="TotalTare" id="ConcTare">
+                <h2>Completed tasks</h2>
+                <p id="NumConc" class="ConcTare">0</p>
+            </div>
+            <div class="TotalTare">
+                <h2>Tasks pending</h2>
+                <p id="numpend" class="numpend">0</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="listTare" id="listTare">
+        <h1 class="h1List">List</h1>
+
+        <div class="tareCrds" id="tareCrds">
+            <p>no tasks</p>
+        </div>
+    </div>
+     <script src="script.js"></script>
+</body>
+
+</html>
